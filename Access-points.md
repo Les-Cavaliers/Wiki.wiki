@@ -8,6 +8,8 @@ Pour en créer une liaison entre 2 pièces :
 
 ## Exemple : 
 ![image](https://github.com/user-attachments/assets/f7afbb14-9010-46b5-a9af-b0a62cd410ca)
+
+
 Légende : 
 - Point rouge : centre de collision pour l’entrée dans la porte
 - Point bleu : point de sortie de la porte
